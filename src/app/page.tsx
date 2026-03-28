@@ -189,7 +189,7 @@ export default function LandingPage() {
           quote: "I have never seen such a high-end botanical approach in Tunisia. PAMKI is the gold standard.",
           name: "Amira K.",
           role: "Beauty Consultant",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ba20kwxdVxoN9uL8M6OXzRyNOR/elegant-portrait-of-a-satisfied-customer-1774712673163-6f02f813.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ba20kwxdVxoN9uL8M6OXzRyNOR/elegant-portrait-of-a-satisfied-customer-1774712673163-6f02f813.png?_wi=1",
         },
         {
           id: "test2",
@@ -221,7 +221,7 @@ export default function LandingPage() {
           quote: "My skin glows like never before. A truly transformative experience.",
           name: "Nadia S.",
           role: "Wellness Influencer",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ba20kwxdVxoN9uL8M6OXzRyNOR/elegant-portrait-of-a-satisfied-customer-1774712673163-6f02f813.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ba20kwxdVxoN9uL8M6OXzRyNOR/elegant-portrait-of-a-satisfied-customer-1774712673163-6f02f813.png?_wi=2",
         },
       ]}
       title="The PAMKI Experience"
