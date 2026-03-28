@@ -136,7 +136,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       testimonials={[
         {
-          id: "test1",          title: "Pure Quality",          quote: "I have never seen such a high-end botanical approach in Tunisia. PAMKI is the gold standard.",          name: "Amira K.",          role: "Beauty Consultant",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ba20kwxdVxoN9uL8M6OXzRyNOR/elegant-portrait-of-a-satisfied-customer-1774712673163-6f02f813.png"},
+          id: "test1",          title: "Pure Quality",          quote: "I have never seen such a high-end botanical approach in Tunisia. PAMKI is the gold standard.",          name: "Amira K.",          role: "Beauty Consultant",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ba20kwxdVxoN9uL8M6OXzRyNOR/elegant-portrait-of-a-satisfied-customer-1774712673163-6f02f813.png?_wi=1"},
         {
           id: "test2",          title: "Life Changing",          quote: "The prickly pear oil is incredible. My skin texture has visibly improved in two weeks.",          name: "Selim M.",          role: "Verified Customer",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ba20kwxdVxoN9uL8M6OXzRyNOR/elegant-portrait-of-a-woman-in-her-30s-n-1774712676598-e284523c.png"},
         {
@@ -144,7 +144,7 @@ export default function LandingPage() {
         {
           id: "test4",          title: "Authentic Luxury",          quote: "The packaging, the scent, the results—everything is perfect. PAMKI is true craftsmanship.",          name: "Omar F.",          role: "Entrepreneur",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ba20kwxdVxoN9uL8M6OXzRyNOR/portrait-of-a-man-with-healthy-skin-brig-1774712672969-d3e475d9.png"},
         {
-          id: "test5",          title: "Radiant Results",          quote: "My skin glows like never before. A truly transformative experience.",          name: "Nadia S.",          role: "Wellness Influencer",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ba20kwxdVxoN9uL8M6OXzRyNOR/elegant-portrait-of-a-satisfied-customer-1774712673163-6f02f813.png"},
+          id: "test5",          title: "Radiant Results",          quote: "My skin glows like never before. A truly transformative experience.",          name: "Nadia S.",          role: "Wellness Influencer",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ba20kwxdVxoN9uL8M6OXzRyNOR/elegant-portrait-of-a-satisfied-customer-1774712673163-6f02f813.png?_wi=2"},
       ]}
       title="The PAMKI Experience"
       description="Trusted by skincare enthusiasts who value quality over compromise."
