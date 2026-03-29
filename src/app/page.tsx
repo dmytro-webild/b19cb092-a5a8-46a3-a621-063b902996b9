@@ -98,11 +98,11 @@ export default function LandingPage() {
       useInvertedBackground={false}
       products={[
         {
-          id: "p1",          name: "Nourishing Neroli Extract",          price: "85.00 DT",          variant: "50ml",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ba20kwxdVxoN9uL8M6OXzRyNOR/luxury-product-shot-of-a-premium-oil-bot-1774712672485-64b08a83.png"},
+          id: "p1",          name: "castor oil  Extract",          price: "",          variant: "50ml",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ba20kwxdVxoN9uL8M6OXzRyNOR/uploaded-1774774809226-zu2yf9as.jpg"},
         {
-          id: "p2",          name: "Revitalizing Prickly Pear",          price: "120.00 DT",          variant: "30ml",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ba20kwxdVxoN9uL8M6OXzRyNOR/luxury-product-shot-of-a-premium-serum-b-1774712672723-c41c507f.png"},
+          id: "p2",          name: "Revitalizing Prickly Pear",          price: "",          variant: "30ml",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ba20kwxdVxoN9uL8M6OXzRyNOR/uploaded-1774774766751-6i3p2yge.png"},
         {
-          id: "p3",          name: "Pure Olive Elixir",          price: "65.00 DT",          variant: "100ml",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ba20kwxdVxoN9uL8M6OXzRyNOR/luxury-product-shot-of-a-premium-treatme-1774712674687-25288711.png"},
+          id: "p3",          name: "Pure Olive Elixir",          price: "",          variant: "100ml",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ba20kwxdVxoN9uL8M6OXzRyNOR/luxury-product-shot-of-a-premium-treatme-1774712674687-25288711.png"},
       ]}
       title="Signature Extracts"
       description="Our collection of premium cold-pressed botanical oils, curated for transformative skincare."
